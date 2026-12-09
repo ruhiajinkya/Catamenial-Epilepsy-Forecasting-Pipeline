@@ -1,0 +1,67 @@
+{
+  "pairing": "null",
+  "epoch_sec": 30.0,
+  "eeg_only": {
+    "n_train": 336,
+    "n_test": 84,
+    "test_seizure_frac": 0.25,
+    "auroc": 0.999244142101285,
+    "avg_precision": 0.9978354978354979,
+    "threshold": 0.9820155891517883,
+    "f1": 0.8947368421052632,
+    "sensitivity": 0.8095238095238095,
+    "specificity": 1.0,
+    "confusion[tn,fp,fn,tp]": [
+      63,
+      0,
+      4,
+      17
+    ]
+  },
+  "hormone_only": {
+    "n_train": 336,
+    "n_test": 84,
+    "test_seizure_frac": 0.25,
+    "auroc": 0.5359032501889645,
+    "avg_precision": 0.27253027947541264,
+    "threshold": 0.02135136085932702,
+    "f1": 0.4,
+    "sensitivity": 1.0,
+    "specificity": 0.0,
+    "confusion[tn,fp,fn,tp]": [
+      0,
+      63,
+      0,
+      21
+    ]
+  },
+  "eeg_plus_hormone": {
+    "n_train": 336,
+    "n_test": 84,
+    "test_seizure_frac": 0.25,
+    "auroc": 0.999244142101285,
+    "avg_precision": 0.9978354978354979,
+    "threshold": 0.9824428340972466,
+    "f1": 0.8947368421052632,
+    "sensitivity": 0.8095238095238095,
+    "specificity": 1.0,
+    "confusion[tn,fp,fn,tp]": [
+      63,
+      0,
+      4,
+      17
+    ],
+    "perm_importance_top": {
+      "log_total_power": 0.2382,
+      "wavelet_relE_L0": 0.0014,
+      "relpow_theta": 0.0008,
+      "wavelet_relE_L4": 0.0008,
+      "wavelet_relE_L5": 0.0005,
+      "wavelet_relE_L3": 0.0002,
+      "relpow_delta": 0.0,
+      "relpow_alpha": 0.0,
+      "relpow_beta": 0.0,
+      "relpow_gamma_lo": 0.0
+    }
+  }
+}
