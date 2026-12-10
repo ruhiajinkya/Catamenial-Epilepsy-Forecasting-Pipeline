@@ -85,9 +85,10 @@ pip install -r requirements.txt
 ```bash
 # Run multimodal detection pipeline
 python catamenial_seizure_pipeline.py
+python catamenial_seizure_pipeline.py --bonn data/bonn --hormones data/ds005360 --pairing simulated_catamenial --out results_sim.json
 
 # Run longitudinal patient forecasting simulation
-python simulate_catamenial_patients.py --out-dir sim_out
+python simulate_catamenial_patients.py --hhs-root data/ds005360 --out-dir sim_out
 ```
 
 ---
