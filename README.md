@@ -1,8 +1,8 @@
 # Catamenial Seizure Detection & Longitudinal Cycle-Phase Forecasting
 
-A dual-pipeline computational framework for studying **catamenial epilepsy**—seizure clustering linked to menstrual hormone fluctuations—across both multimodal epoch detection and causal multi-day seizure forecasting.
+A dual pipeline computational framework for studying **catamenial epilepsy** seizure clustering linked to menstrual hormone fluctuations across both multimodal epoch detection and causal multi-day seizure forecasting.
 
-Because publicly available datasets rarely unify continuous electroencephalography (EEG), longitudinal hormone measurements, and multi-cycle seizure logs within the same cohort, this repository pairs controlled multimodal detection benchmarks with a longitudinal virtual-patient forecasting simulation.
+Because publicly available datasets rarely unify continuous electroencephalography (EEG), longitudinal hormone measurements, and multi cycle seizure logs within the same cohort, this repository pairs controlled multimodal detection benchmarks with a longitudinal virtual patient forecasting simulation.
 
 ---
 
